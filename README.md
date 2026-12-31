@@ -29,4 +29,4 @@ A Tetris-style mini game that stacks the history of AI — from Token all the wa
 ## ℹ️ 说明
 
 - 本仓库托管的是游戏的受保护 release 构建，通过 GitHub Pages 发布
-- 当前版本：v2026.12.31.1
+- 当前版本：v2026.12.31.10
