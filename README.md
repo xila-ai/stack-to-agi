@@ -29,4 +29,10 @@ A Tetris-style mini game that stacks the history of AI — from Token all the wa
 ## ℹ️ 说明
 
 - 本仓库托管的是游戏的受保护 release 构建，通过 GitHub Pages 发布
-- 当前版本：v2027.01.01.7
+- 当前版本：v2027.01.02.16
+
+## 📱 Android APK
+
+- **下载**：https://github.com/xila-ai/stack-to-agi/releases
+- 在 Releases 里下载最新版 `stack-to-agi-v2027.01.02.16.apk` 安装即可（Android 需允许未知来源安装）
+- APK 与在线版是同一个游戏；存档与浏览器/微信不互通，可用游戏内设置里的存档码导入/导出进度
